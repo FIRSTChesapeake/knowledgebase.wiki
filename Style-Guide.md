@@ -8,6 +8,8 @@ These guides should be written from the perspective of a complete novice to acco
 After writing for a complete novice, make sure the steps are concise. As a general rule of thumb, a step should contain no more than five actions and be accomplished in one physical location. For example, a step could combine "plug in" and "turn on", but should not combine "run cable" and "plug in", because running the cable requires physical movement.
 4. **A picture speaks a thousand words.**  
 A photo should be captured where plugging, unplugging, or identification of an object is concerned. Avoid long descriptions and capture an image where this is occurring. The object or action in question should be the primary focus of the photo, and annotations are encouraged where appropriate.
+5. **But not too many pictures.**  
+For the sake of clarity and flow of the document, no more than two photos should be included per step. If additional photos are needed, this is likely a good sign that a single step is too 
 5. **Watch the jargon.**  
 Jargon, abbreviations, etc. should not be used before they have been defined. The jargon should be defined the first time it is used in *each setup document* where it is used. Precise definition is left to the author, but an example could be "SDI cable (thin black coaxial cable with a twist-lock connector on the end)". Describe the jargon in simple terms, even if this means going past the precise meaning of the acronym.
 6. **Avoid pronouns.**  
